@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio cá nhân của [Tên Bạn] - Full Stack Developer chuyên React, Node.js, UI/UX. Xem các sản phẩm, dự án và liên hệ để hợp tác." />
+  <meta name="keywords" content="full stack developer, react developer, nodejs, portfolio, web developer vietnam" />
+  <meta name="author" content="[Tên Bạn]" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="[Tên Bạn] — Full Stack Developer" />
+  <meta property="og:description" content="Portfolio cá nhân - React, Node.js, UI/UX Designer" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://yoursite.com" />
+  <meta property="og:image" content="https://yoursite.com/og-image.jpg" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="[Tên Bạn] — Full Stack Developer" />
+  <meta name="twitter:description" content="Portfolio cá nhân - React, Node.js, UI/UX" />
+
+  <!-- Canonical -->
+  <link rel="canonical" href="https://yoursite.com" />
+
+  <!-- Preconnect for performance -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:ital,wght@0,400;0,700;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+
+  <title>Đào Văn Vinh Portfolio — Full Stack Developer</title>
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Đào Văn Vinh",
+    "jobTitle": "Full Stack Developer",
+    "url": "https://yoursite.com",
+    "sameAs": [
+      "https://github.com/yourusername",
+      "https://linkedin.com/in/yourusername"
+    ],
+    "knowsAbout": ["React", "Node.js", "TypeScript", "UI/UX Design"]
+  }
+  </script>
+
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav id="navbar" role="banner">
+  <a href="#hero" class="nav-logo" aria-label="Trang chủ">[DCV].dev</a>
+  <ul class="nav-links" role="navigation" aria-label="Menu chính">
+    <li><a href="#about">Giới thiệu</a></li>
+    <li><a href="#stack">Tech Stack</a></li>
+    <li><a href="#products">Sản phẩm</a></li>
+    <li><a href="#certificates">Chứng chỉ</a></li>
+    <li><a href="#socials">Mạng xã hội</a></li>
+    <li><a href="CV.pdf" target="_blank" rel="noopener noreferrer">Xem CV</a></li>
+    <li><a href="#contact" class="nav-cta">Liên hệ →</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Mở menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Nav -->
+<nav class="mobile-nav" id="mobileNav" aria-label="Menu di động">
+  <a href="#about" class="mob-link">Giới thiệu</a>
+  <a href="#stack" class="mob-link">Tech Stack</a>
+  <a href="#products" class="mob-link">Sản phẩm</a>
+  <a href="#certificates" class="mob-link">Chứng chỉ</a>
+  <a href="#socials" class="mob-link">Mạng xã hội</a>
+  <a href="CV.pdf" target="_blank" rel="noopener noreferrer" class="mob-link">Xem CV</a>
+  <a href="#contact" class="mob-link">Liên hệ</a>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section id="hero" aria-label="Hero">
+  <div class="hero">
+    <div class="hero-content">
+      <p class="hero-label">Full Stack Developer</p>
+      <h1>
+        <span class="hero-title-line">Xin chào, tôi là</span>
+        <span class="hero-title-name">Đào Văn Vinh</span>
+      </h1>
+      <p class="hero-desc">
+        Tôi xây dựng các sản phẩm web hiện đại, hiệu suất cao và trải nghiệm người dùng tuyệt vời.
+        Từ giao diện đẹp mắt đến hệ thống backend vững chắc.
+      </p>
+      <div class="hero-btns">
+        <a href="#products" class="btn-primary">Xem sản phẩm →</a>
+        <a href="#contact" class="btn-outline">Liên hệ tôi</a>
+      </div>
+      <div class="stats-row">
+        <div class="stat"><div class="stat-num">1+</div><div class="stat-label">Năm kinh nghiệm</div></div>
+        <div class="stat"><div class="stat-num">20+</div><div class="stat-label">Dự án hoàn thành</div></div>
+        <div class="stat"><div class="stat-num">15+</div><div class="stat-label">Khách hàng hài lòng</div></div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="avatar-wrap">
+        <div class="avatar-ring" aria-hidden="true"></div>
+        <div class="avatar-img" role="img" aria-label="Ảnh đại diện">👨‍💻</div>
+        <div class="avatar-badge">
+          <span class="dot" aria-hidden="true"></span>Sẵn sàng nhận dự án
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" aria-labelledby="about-title">
+  <div class="container">
+    <div class="about-grid">
+      <div class="fade-in">
+        <p class="section-label">01 — Về tôi</p>
+        <h2 class="section-title" id="about-title">Đam mê code,<br />tư duy sản phẩm</h2>
+        <div class="about-text">
+          <p>Tôi là một <strong>Full Stack Developer</strong> với hơn 3 năm kinh nghiệm xây dựng ứng dụng web từ đầu đến cuối. Từ thiết kế UI/UX cho đến triển khai hệ thống backend.</p>
+          <p>Tôi tin rằng code tốt không chỉ là code chạy được — mà là code <strong>đẹp, bảo trì được và mang lại giá trị thực</strong> cho người dùng cuối.</p>
+          <p>Khi không code, tôi thích đọc sách về công nghệ, đóng góp open-source và chia sẻ kiến thức với cộng đồng developer Việt Nam.</p>
+        </div>
+      </div>
+      <div class="fade-in">
+        <div class="about-info" role="list" aria-label="Thông tin cá nhân">
+          <div class="info-item" role="listitem">
+            <div class="info-key">Vị trí</div>
+            <div class="info-val">Hà Nội, Việt Nam</div>
+          </div>
+          <div class="info-item" role="listitem">
+            <div class="info-key">Kinh nghiệm</div>
+            <div class="info-val">3+ năm</div>
+          </div>
+          <div class="info-item" role="listitem">
+            <div class="info-key">Học vấn</div>
+            <div class="info-val">CNTT — ĐHBK HN</div>
+          </div>
+          <div class="info-item" role="listitem">
+            <div class="info-key">Ngôn ngữ</div>
+            <div class="info-val">Tiếng Việt, English</div>
+          </div>
+          <div class="info-item" role="listitem">
+            <div class="info-key">Chuyên môn</div>
+            <div class="info-val">React, Node.js</div>
+          </div>
+          <div class="info-item" role="listitem">
+            <div class="info-key">Trạng thái</div>
+            <div class="info-val available-status">● Sẵn sàng freelance</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== TECH STACK ===== -->
+<section id="stack" aria-labelledby="stack-title">
+  <div class="container">
+    <p class="section-label">02 — Công nghệ</p>
+    <h2 class="section-title" id="stack-title">Tech Stack</h2>
+    <p class="section-sub">Các công nghệ tôi sử dụng hàng ngày để xây dựng sản phẩm hiện đại.</p>
+
+    <div class="tech-grid" role="list" aria-label="Danh sách công nghệ">
+      <article class="tech-category fade-in" role="listitem">
+        <div class="tech-cat-label">Frontend</div>
+        <div class="tech-items">
+          <span class="tech-tag">React</span>
+          <span class="tech-tag">Next.js</span>
+          <span class="tech-tag">TypeScript</span>
+          <span class="tech-tag">Tailwind CSS</span>
+          <span class="tech-tag">Framer Motion</span>
+          <span class="tech-tag">Redux</span>
+        </div>
+      </article>
+
+      <article class="tech-category fade-in" role="listitem">
+        <div class="tech-cat-label">Backend</div>
+        <div class="tech-items">
+          <span class="tech-tag">Node.js</span>
+          <span class="tech-tag">Express</span>
+          <span class="tech-tag">NestJS</span>
+          <span class="tech-tag">REST API</span>
+          <span class="tech-tag">GraphQL</span>
+          <span class="tech-tag">WebSocket</span>
+        </div>
+      </article>
+
+      <article class="tech-category fade-in" role="listitem">
+        <div class="tech-cat-label">Database</div>
+        <div class="tech-items">
+          <span class="tech-tag">PostgreSQL</span>
+          <span class="tech-tag">MongoDB</span>
+          <span class="tech-tag">Redis</span>
+          <span class="tech-tag">Prisma</span>
+          <span class="tech-tag">Mongoose</span>
+        </div>
+      </article>
+
+      <article class="tech-category fade-in" role="listitem">
+        <div class="tech-cat-label">DevOps & Cloud</div>
+        <div class="tech-items">
+          <span class="tech-tag">Docker</span>
+          <span class="tech-tag">AWS</span>
+          <span class="tech-tag">Vercel</span>
+          <span class="tech-tag">GitHub Actions</span>
+          <span class="tech-tag">Nginx</span>
+        </div>
+      </article>
+
+      <article class="tech-category fade-in" role="listitem">
+        <div class="tech-cat-label">Mobile</div>
+        <div class="tech-items">
+          <span class="tech-tag">React Native</span>
+          <span class="tech-tag">Expo</span>
+          <span class="tech-tag">PWA</span>
+        </div>
+      </article>
+
+      <article class="tech-category fade-in" role="listitem">
+        <div class="tech-cat-label">AI</div>
+        <div class="tech-items">
+          <span class="tech-tag">YOLO</span>
+          <span class="tech-tag">MediaPipe</span>
+          <span class="tech-tag">Groq API</span>
+          <span class="tech-tag">Computer Vision</span>
+          <span class="tech-tag">OpenCV</span>
+        </div>
+      </article>
+
+      <article class="tech-category fade-in" role="listitem">
+        <div class="tech-cat-label">Design & Tools</div>
+        <div class="tech-items">
+          <span class="tech-tag">Figma</span>
+          <span class="tech-tag">Git</span>
+          <span class="tech-tag">Postman</span>
+          <span class="tech-tag">VS Code</span>
+          <span class="tech-tag">Linux</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PRODUCTS ===== -->
+<section id="products" aria-labelledby="products-title">
+  <div class="container">
+    <p class="section-label">03 — Sản phẩm</p>
+    <h2 class="section-title" id="products-title">Các sản phẩm<br />đã xây dựng</h2>
+    <p class="section-sub">Mỗi sản phẩm là một câu chuyện — từ ý tưởng đến sản phẩm thực tế. Liên hệ để mua license hoặc tùy chỉnh theo nhu cầu.</p>
+
+    <div class="products-grid" role="list" aria-label="Danh sách sản phẩm">
+
+      <!-- Product 1 -->
+      <article class="product-card fade-in" role="listitem" itemscope itemtype="https://schema.org/Product">
+        <div class="product-media">
+          <div class="img-placeholder" role="img" aria-label="Ảnh SaaS Dashboard">
+            📊 SaaS Dashboard Preview
+          </div>
+          <span class="product-badge">Web App</span>
+          <div class="product-play" aria-hidden="true">
+            <button class="play-btn" aria-label="Xem video demo" data-demo-id="demo1">
+              <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="product-body">
+          <div class="product-tags">
+            <span class="product-tag">Next.js</span>
+            <span class="product-tag">PostgreSQL</span>
+            <span class="product-tag">Stripe</span>
+          </div>
+          <h3 class="product-name" itemprop="name">SaaS Analytics Dashboard</h3>
+          <p class="product-desc" itemprop="description">
+            Bộ dashboard quản lý SaaS hoàn chỉnh: quản lý người dùng, subscription, thanh toán Stripe, báo cáo real-time và nhiều hơn nữa.
+          </p>
+          <div class="product-footer">
+            <div class="product-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+              <span itemprop="price" content="4500000">4.500.000</span>₫
+              <small>License vĩnh viễn</small>
+            </div>
+            <a href="#contact" class="btn-contact" aria-label="Liên hệ mua SaaS Analytics Dashboard">Mua ngay</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Product 2 -->
+      <article class="product-card fade-in" role="listitem" itemscope itemtype="https://schema.org/Product">
+        <div class="product-media">
+          <div class="img-placeholder" role="img" aria-label="Ảnh E-Commerce Platform">
+            🛒 E-Commerce Platform Preview
+          </div>
+          <span class="product-badge">E-Commerce</span>
+          <div class="product-play" aria-hidden="true">
+            <button class="play-btn" aria-label="Xem video demo" data-demo-id="demo2">
+              <svg viewBox="0 0 24 24"><polygon points="5,3 19,12 5,21"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="product-body">
+          <div class="product-tags">
+            <span class="product-tag">React</span>
+            <span class="product-tag">Node.js</span>
+            <span class="product-tag">MongoDB</span>
+          </div>
+          <h3 class="product-name" itemprop="name">E-Commerce Full Solution</h3>
+          <p class="product-desc" itemprop="description">
+            Nền tảng thương mại điện tử đầy đủ tính năng: giỏ hàng, thanh toán, quản lý kho hàng, đơn hàng và admin panel mạnh mẽ.
+          </p>
+          <div class="product-footer">
+            <div class="product-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+              <span itemprop="price" content="6000000">6.000.000</span>₫
+              <small>Source code + deploy</small>
+            </div>
+            <a href="#contact" class="btn-contact" aria-label="Liên hệ mua E-Commerce Solution">Mua ngay</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Product 3 -->
+      <article class="product-card fade-in" role="listitem" itemscope itemtype="https://schema.org/Product">
+        <div class="product-media">
+          <div class="img-placeholder" role="img" aria-label="Ảnh Mobile App Template">
+            📱 Mobile App Preview
+          </div>
+          <span class="product-badge">Mobile</span>
+        </div>
+        <div class="product-body">
+          <div class="product-tags">
+            <span class="product-tag">React Native</span>
+            <span class="product-tag">Expo</span>
+            <span class="product-tag">Firebase</span>
+          </div>
+          <h3 class="product-name" itemprop="name">React Native Starter Kit</h3>
+          <p class="product-desc" itemprop="description">
+            Template React Native production-ready với auth, navigation, push notification, dark mode và hơn 30 component UI sẵn dùng.
+          </p>
+          <div class="product-footer">
+            <div class="product-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+              <span itemprop="price" content="2500000">2.500.000</span>₫
+              <small>License + 6 tháng update</small>
+            </div>
+            <a href="#contact" class="btn-contact" aria-label="Liên hệ mua React Native Starter Kit">Mua ngay</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Product 4 -->
+      <article class="product-card fade-in" role="listitem" itemscope itemtype="https://schema.org/Product">
+        <div class="product-media">
+          <div class="img-placeholder" role="img" aria-label="Ảnh Landing Page Builder">
+            🎨 Landing Page Preview
+          </div>
+          <span class="product-badge">Template</span>
+        </div>
+        <div class="product-body">
+          <div class="product-tags">
+            <span class="product-tag">Next.js</span>
+            <span class="product-tag">Tailwind</span>
+            <span class="product-tag">Framer</span>
+          </div>
+          <h3 class="product-name" itemprop="name">Landing Page Premium Template</h3>
+          <p class="product-desc" itemprop="description">
+            Bộ 10 landing page template cao cấp, tối ưu SEO, animation mượt, responsive hoàn hảo. Dễ tùy chỉnh theo brand.
+          </p>
+          <div class="product-footer">
+            <div class="product-price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+              <span itemprop="price" content="1200000">1.200.000</span>₫
+              <small>10 templates trọn bộ</small>
+            </div>
+            <a href="#contact" class="btn-contact" aria-label="Liên hệ mua Landing Page Template">Mua ngay</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== CERTIFICATES ===== -->
+<section id="certificates" aria-labelledby="certificates-title">
+  <div class="container">
+    <p class="section-label">04 — Chứng chỉ</p>
+    <h2 class="section-title" id="certificates-title">Chứng chỉ<br />và thành tựu</h2>
+    <p class="section-sub">Các chứng chỉ, khóa học và thành tựu chuyên môn nổi bật trong quá trình học tập và làm việc.</p>
+
+    <div class="certificates-grid" role="list" aria-label="Danh sách chứng chỉ">
+      <article class="certificate-card fade-in" role="listitem">
+        <div class="certificate-meta">Frontend</div>
+        <h3>Web Development</h3>
+        <p>React, UI responsive, tối ưu hiệu năng giao diện và trải nghiệm người dùng.</p>
+      </article>
+
+      <article class="certificate-card fade-in" role="listitem">
+        <div class="certificate-meta">Backend</div>
+        <h3>API & Database</h3>
+        <p>Node.js, REST API, database design và xây dựng hệ thống server-side.</p>
+      </article>
+
+      <article class="certificate-card fade-in" role="listitem">
+        <div class="certificate-meta">AI</div>
+        <h3>Computer Vision</h3>
+        <p>YOLO, MediaPipe, OpenCV và tích hợp AI API vào sản phẩm thực tế.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SOCIALS ===== -->
+<section id="socials" aria-labelledby="socials-title">
+  <div class="container">
+    <p class="section-label">05 — Mạng xã hội</p>
+    <h2 class="section-title" id="socials-title">Kết nối<br />với tôi</h2>
+    <p class="section-sub">Theo dõi các dự án, source code và cập nhật mới nhất của tôi qua các nền tảng bên dưới.</p>
+
+    <div class="socials-grid" role="list" aria-label="Danh sách mạng xã hội">
+      <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" class="social-card fade-in" role="listitem">
+        <span>GH</span>
+        <div>
+          <h3>GitHub</h3>
+          <p>github.com/yourusername</p>
+        </div>
+      </a>
+
+      <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" class="social-card fade-in" role="listitem">
+        <span>LI</span>
+        <div>
+          <h3>LinkedIn</h3>
+          <p>linkedin.com/in/yourusername</p>
+        </div>
+      </a>
+
+      <a href="https://twitter.com/yourusername" target="_blank" rel="noopener noreferrer" class="social-card fade-in" role="listitem">
+        <span>TW</span>
+        <div>
+          <h3>Twitter</h3>
+          <p>twitter.com/yourusername</p>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" aria-labelledby="contact-title">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="fade-in">
+        <p class="section-label">06 — Liên hệ</p>
+        <h2 class="section-title" id="contact-title">Hãy cùng<br />xây dựng gì đó</h2>
+        <p class="section-sub">Có dự án trong đầu? Muốn mua sản phẩm? Hay chỉ muốn nói chuyện về code? Tôi luôn sẵn sàng!</p>
+
+        <div class="contact-info-items" role="list" aria-label="Thông tin liên hệ">
+          <a href="mailto:hello@yoursite.com" class="contact-item" role="listitem">
+            <div class="contact-icon" aria-hidden="true">📧</div>
+            <div class="contact-detail">
+              <div class="contact-label">Email</div>
+              <div class="contact-val">hello@yoursite.com</div>
+            </div>
+          </a>
+          <a href="tel:+84912345678" class="contact-item" role="listitem">
+            <div class="contact-icon" aria-hidden="true">📱</div>
+            <div class="contact-detail">
+              <div class="contact-label">Điện thoại / Zalo</div>
+              <div class="contact-val">+84 912 345 678</div>
+            </div>
+          </a>
+          <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" class="contact-item" role="listitem">
+            <div class="contact-icon" aria-hidden="true">💻</div>
+            <div class="contact-detail">
+              <div class="contact-label">GitHub</div>
+              <div class="contact-val">github.com/yourusername</div>
+            </div>
+          </a>
+          <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" class="contact-item" role="listitem">
+            <div class="contact-icon" aria-hidden="true">🔗</div>
+            <div class="contact-detail">
+              <div class="contact-label">LinkedIn</div>
+              <div class="contact-val">linkedin.com/in/yourusername</div>
+            </div>
+          </a>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="contact-form fade-in" role="complementary" aria-label="Form liên hệ">
+        <h3 class="contact-form-title">Gửi tin nhắn</h3>
+        <form id="contactForm" novalidate aria-label="Form gửi tin nhắn">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Họ tên</label>
+              <input type="text" id="fname" name="fname" placeholder="Nguyễn Văn A" required autocomplete="name" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="ban@email.com" required autocomplete="email" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="subject">Chủ đề</label>
+            <select id="subject" name="subject">
+              <option value="">-- Chọn chủ đề --</option>
+              <option value="buy">Mua sản phẩm</option>
+              <option value="custom">Phát triển tùy chỉnh</option>
+              <option value="consult">Tư vấn kỹ thuật</option>
+              <option value="other">Khác</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Nội dung</label>
+            <textarea id="message" name="message" placeholder="Mô tả yêu cầu hoặc sản phẩm bạn quan tâm..." required></textarea>
+          </div>
+          <button type="submit" class="form-submit" id="submitBtn">Gửi tin nhắn →</button>
+          <p id="formStatus" class="form-status"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">[DCV].dev</div>
+    <p class="footer-copy">© 2025 Profolio. Được xây dựng bởi Đào Văn Vinh tại Hà Nội.</p>
+    <div class="footer-socials" aria-label="Mạng xã hội">
+      <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub">GH</a>
+      <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">LI</a>
+      <a href="https://twitter.com/yourusername" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Twitter">TW</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== SCRIPTS ===== -->
+<script src="js/main.js" defer></script>
+
+</body>
+</html>

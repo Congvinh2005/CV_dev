@@ -1,0 +1,123 @@
+// === Navbar scroll effect ===
+const navbar = document.getElementById('navbar');
+window.addEventListener('scroll', () => {
+  navbar.classList.toggle('scrolled', window.scrollY > 40);
+}, { passive: true });
+
+// === Hamburger menu ===
+const hamburger = document.getElementById('hamburger');
+const mobileNav = document.getElementById('mobileNav');
+
+hamburger.addEventListener('click', () => {
+  const isOpen = mobileNav.classList.toggle('open');
+  hamburger.classList.toggle('open', isOpen);
+  hamburger.setAttribute('aria-expanded', isOpen);
+  document.body.style.overflow = isOpen ? 'hidden' : '';
+});
+
+document.querySelectorAll('.mob-link').forEach(link => {
+  link.addEventListener('click', () => {
+    mobileNav.classList.remove('open');
+    hamburger.classList.remove('open');
+    hamburger.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  });
+});
+
+// === Intersection Observer — Lazy fade-in ===
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, i) => {
+    if (entry.isIntersecting) {
+      // Stagger delay for grouped items
+      setTimeout(() => {
+        entry.target.classList.add('visible');
+      }, entry.target.dataset.delay || 0);
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+
+// Add stagger delays to grid items
+document.querySelectorAll('.fade-in').forEach((el, i) => {
+  const siblings = el.parentElement.querySelectorAll('.fade-in');
+  const idx = Array.from(siblings).indexOf(el);
+  el.dataset.delay = idx * 80;
+  observer.observe(el);
+});
+
+// === Lazy load images ===
+if ('loading' in HTMLImageElement.prototype) {
+  document.querySelectorAll('img[data-src]').forEach(img => {
+    img.src = img.dataset.src;
+  });
+} else {
+  const imgObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        const img = entry.target;
+        img.src = img.dataset.src;
+        imgObserver.unobserve(img);
+      }
+    });
+  });
+  document.querySelectorAll('img[data-src]').forEach(img => imgObserver.observe(img));
+}
+
+// === Demo modal (placeholder) ===
+function openDemo(id) {
+  alert('Video demo: ' + id + '\n\nThay thế hàm này bằng modal video thực tế của bạn.');
+}
+
+document.querySelectorAll('[data-demo-id]').forEach(button => {
+  button.addEventListener('click', () => {
+    openDemo(button.dataset.demoId);
+  });
+});
+
+// === Contact form ===
+const contactForm = document.getElementById('contactForm');
+const submitBtn = document.getElementById('submitBtn');
+const formStatus = document.getElementById('formStatus');
+
+contactForm.addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const data = Object.fromEntries(new FormData(contactForm));
+
+  if (!data.fname || !data.email || !data.message) {
+    formStatus.classList.add('error');
+    formStatus.textContent = '⚠️ Vui lòng điền đầy đủ thông tin.';
+    formStatus.classList.add('visible');
+    return;
+  }
+
+  submitBtn.textContent = 'Đang gửi...';
+  submitBtn.disabled = true;
+
+  // Simulate send — replace with real API call
+  await new Promise(r => setTimeout(r, 1200));
+
+  formStatus.classList.remove('error');
+  formStatus.textContent = '✓ Tin nhắn đã gửi! Tôi sẽ phản hồi trong 24 giờ.';
+  formStatus.classList.add('visible');
+  submitBtn.textContent = 'Đã gửi ✓';
+  contactForm.reset();
+
+  setTimeout(() => {
+    submitBtn.textContent = 'Gửi tin nhắn →';
+    submitBtn.disabled = false;
+    formStatus.classList.remove('visible');
+  }, 5000);
+});
+
+// === Smooth scroll offset for fixed nav ===
+document.querySelectorAll('a[href^="#"]').forEach(a => {
+  a.addEventListener('click', e => {
+    const id = a.getAttribute('href').slice(1);
+    const el = document.getElementById(id);
+    if (el) {
+      e.preventDefault();
+      const top = el.getBoundingClientRect().top + window.scrollY - 72;
+      window.scrollTo({ top, behavior: 'smooth' });
+    }
+  });
+});
