@@ -74,6 +74,34 @@ document.querySelectorAll('[data-demo-id]').forEach(button => {
   });
 });
 
+// === MBBank QR modal ===
+const mbbankModal = document.getElementById('mbbankModal');
+const mbbankOpenBtn = document.querySelector('[data-mbbank-modal-open]');
+const mbbankCloseBtns = document.querySelectorAll('[data-mbbank-modal-close]');
+
+function openMbbankModal() {
+  mbbankModal.classList.add('open');
+  mbbankModal.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeMbbankModal() {
+  mbbankModal.classList.remove('open');
+  mbbankModal.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+}
+
+mbbankOpenBtn.addEventListener('click', openMbbankModal);
+mbbankCloseBtns.forEach(button => {
+  button.addEventListener('click', closeMbbankModal);
+});
+
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape' && mbbankModal.classList.contains('open')) {
+    closeMbbankModal();
+  }
+});
+
 // === Contact form ===
 const contactForm = document.getElementById('contactForm');
 const submitBtn = document.getElementById('submitBtn');
