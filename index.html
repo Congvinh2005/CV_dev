@@ -54,7 +54,7 @@
 <nav id="navbar" role="banner">
   <a href="#hero" class="nav-logo" aria-label="Trang chủ">[DCV].dev</a>
   <ul class="nav-links" role="navigation" aria-label="Menu chính">
-    <li><a href="#about">Giới thiệu</a></li>
+    <li><a href="#hero">Giới thiệu</a></li>
     <li><a href="#journey">Hành trình</a></li>
     <li><a href="#stack">Tech Stack</a></li>
     <li><a href="#products">Sản phẩm</a></li>
@@ -70,7 +70,7 @@
 
 <!-- Mobile Nav -->
 <nav class="mobile-nav" id="mobileNav" aria-label="Menu di động">
-  <a href="#about" class="mob-link">Giới thiệu</a>
+  <a href="#hero" class="mob-link">Giới thiệu</a>
   <a href="#journey" class="mob-link">Hành trình</a>
   <a href="#stack" class="mob-link">Tech Stack</a>
   <a href="#products" class="mob-link">Sản phẩm</a>
@@ -80,82 +80,65 @@
   <a href="#contact" class="mob-link">Liên hệ</a>
 </nav>
 
-<!-- ===== HERO ===== -->
-<section id="hero" aria-label="Hero">
-  <div class="hero">
-    <div class="hero-content">
-      <p class="hero-label">Full Stack Developer</p>
-      <h1>
-        <span class="hero-title-line">Xin chào, tôi là</span>
-        <span class="hero-title-name">Đào Văn Vinh</span>
-      </h1>
-      <p class="hero-desc">
-        Tôi xây dựng các sản phẩm web hiện đại, hiệu suất cao và trải nghiệm người dùng tuyệt vời.
-        Từ giao diện đẹp mắt đến hệ thống backend vững chắc.
-      </p>
-      <div class="hero-btns">
-        <a href="#products" class="btn-primary">Xem sản phẩm →</a>
-        <a href="#contact" class="btn-outline">Liên hệ tôi</a>
+<!-- ===== HERO & ABOUT ===== -->
+<section id="hero" aria-label="Giới thiệu">
+  <div class="hero-shell">
+    <div class="hero">
+      <div class="hero-content">
+        <p class="hero-label">Full Stack Developer</p>
+        <h1>
+          <span class="hero-title-line">Xin chào, tôi là</span>
+          <span class="hero-title-name">Đào Văn Vinh</span>
+        </h1>
+        <p class="hero-desc">
+          <strong>Full Stack Developer</strong> với 6 tháng kinh nghiệm thực tế xây dựng ứng dụng web end-to-end — từ giao diện hiện đại đến hệ thống backend vững chắc. Tôi hướng tới mã nguồn <strong>sạch, dễ bảo trì và mang lại giá trị thực</strong> cho người dùng.
+        </p>
+        <div class="hero-btns">
+          <a href="#products" class="btn-primary">Xem sản phẩm →</a>
+          <a href="#contact" class="btn-outline">Liên hệ tôi</a>
+        </div>
+        <div class="stats-row">
+          <div class="stat"><div class="stat-num">6 tháng</div><div class="stat-label">Kinh nghiệm thực tế</div></div>
+          <div class="stat"><div class="stat-num">20+</div><div class="stat-label">Dự án hoàn thành</div></div>
+          <div class="stat"><div class="stat-num">15+</div><div class="stat-label">Khách hàng hài lòng</div></div>
+        </div>
       </div>
-      <div class="stats-row">
-        <div class="stat"><div class="stat-num">6 tháng</div><div class="stat-label">Kinh nghiệm thực tế</div></div>
-        <div class="stat"><div class="stat-num">20+</div><div class="stat-label">Dự án hoàn thành</div></div>
-        <div class="stat"><div class="stat-num">15+</div><div class="stat-label">Khách hàng hài lòng</div></div>
+
+      <div class="hero-visual">
+        <div class="avatar-wrap">
+          <div class="avatar-ring" aria-hidden="true"></div>
+          <img class="avatar-img" src="img/avatar/anh_CV.jpg" alt="Ảnh đại diện Đào Văn Vinh" />
+          <div class="avatar-badge">
+            <span class="dot" aria-hidden="true"></span>Sẵn sàng nhận dự án
+          </div>
+        </div>
       </div>
     </div>
 
-    <div class="hero-visual">
-      <div class="avatar-wrap">
-        <div class="avatar-ring" aria-hidden="true"></div>
-        <img class="avatar-img" src="img/avatar/anh_CV.jpg" alt="Ảnh đại diện Đào Văn Vinh" />
-        <div class="avatar-badge">
-          <span class="dot" aria-hidden="true"></span>Sẵn sàng nhận dự án
-        </div>
+    <div class="about-info hero-info" role="list" aria-label="Thông tin cá nhân">
+      <div class="info-item" role="listitem">
+        <div class="info-key">Vị trí</div>
+        <div class="info-val">Hà Nội, Việt Nam</div>
       </div>
-    </div>
-  </div>
-</section>
-
-<!-- ===== ABOUT ===== -->
-<section id="about" aria-labelledby="about-title">
-  <div class="container">
-    <div class="about-grid">
-      <div class="fade-in">
-        <p class="section-label">01 — Về tôi</p>
-        <h2 class="section-title" id="about-title">Đam mê code,<br />tư duy sản phẩm</h2>
-        <div class="about-text">
-          <p>Tôi là một <strong>Full Stack Developer</strong> với 6 tháng kinh nghiệm thực tế xây dựng ứng dụng web từ đầu đến cuối. Từ thiết kế UI/UX cho đến triển khai hệ thống backend.</p>
-          <p>Tôi tin rằng code tốt không chỉ là code chạy được — mà là code <strong>đẹp, bảo trì được và mang lại giá trị thực</strong> cho người dùng cuối.</p>
-          <p>Khi không code, tôi thích đọc sách về công nghệ, đóng góp open-source và chia sẻ kiến thức với cộng đồng developer Việt Nam.</p>
-        </div>
+      <div class="info-item" role="listitem">
+        <div class="info-key">Kinh nghiệm</div>
+        <div class="info-val">6 tháng thực tế</div>
       </div>
-      <div class="fade-in">
-        <div class="about-info" role="list" aria-label="Thông tin cá nhân">
-          <div class="info-item" role="listitem">
-            <div class="info-key">Vị trí</div>
-            <div class="info-val">Hà Nội, Việt Nam</div>
-          </div>
-          <div class="info-item" role="listitem">
-            <div class="info-key">Kinh nghiệm</div>
-            <div class="info-val">6 tháng thực tế</div>
-          </div>
-          <div class="info-item" role="listitem">
-            <div class="info-key">Học vấn</div>
-            <div class="info-val">CNTT — ĐH Công nghệ GTVT ( HN)</div>
-          </div>
-          <div class="info-item" role="listitem">
-            <div class="info-key">Ngôn ngữ</div>
-            <div class="info-val">Tiếng Việt, English</div>
-          </div>
-          <div class="info-item" role="listitem">
-            <div class="info-key">Chuyên môn</div>
-            <div class="info-val">React, Spring Boot</div>
-          </div>
-          <div class="info-item" role="listitem">
-            <div class="info-key">Trạng thái</div>
-            <div class="info-val available-status">● Sẵn sàng  </div>
-          </div>
-        </div>
+      <div class="info-item" role="listitem">
+        <div class="info-key">Học vấn</div>
+        <div class="info-val">CNTT — ĐH Công nghệ GTVT (UTT)</div>
+      </div>
+      <div class="info-item" role="listitem">
+        <div class="info-key">Ngôn ngữ</div>
+        <div class="info-val">Tiếng Việt, English (TOEIC 635)</div>
+      </div>
+      <div class="info-item" role="listitem">
+        <div class="info-key">Chuyên môn</div>
+        <div class="info-val">Java / Spring Boot · Angular / React</div>
+      </div>
+      <div class="info-item" role="listitem">
+        <div class="info-key">Trạng thái</div>
+        <div class="info-val available-status">● Sẵn sàng</div>
       </div>
     </div>
   </div>
@@ -165,7 +148,7 @@
 <section id="journey" aria-labelledby="journey-title">
   <div class="container">
     <div class="journey-header fade-in">
-      <p class="section-label">02 — Hành trình</p>
+      <p class="section-label">01 — Hành trình</p>
       <div class="section-head">
         <h2 class="section-title" id="journey-title">Chặng đường phát triển</h2>
         <p class="section-sub">Những cột mốc học tập, giải thưởng, dự án và kinh nghiệm thực tế định hình con đường Software Engineer của tôi.</p>
@@ -283,7 +266,7 @@
 <!-- ===== TECH STACK ===== -->
 <section id="stack" aria-labelledby="stack-title">
   <div class="container">
-    <p class="section-label">03 — Công nghệ</p>
+    <p class="section-label">02 — Công nghệ</p>
     <div class="section-head">
       <h2 class="section-title" id="stack-title">Tech Stack</h2>
       <p class="section-sub">Các công nghệ tôi sử dụng hàng ngày để xây dựng sản phẩm hiện đại.</p>
@@ -419,7 +402,7 @@
 <!-- ===== PRODUCTS ===== -->
 <section id="products" aria-labelledby="products-title">
   <div class="container">
-    <p class="section-label">04 — Sản phẩm</p>
+    <p class="section-label">03 — Sản phẩm</p>
     <div class="section-head">
       <h2 class="section-title" id="products-title">Dự án &amp; sản phẩm nổi bật</h2>
       <p class="section-sub">Các hệ thống Full-Stack, Backend, AI và công cụ web tôi đã trực tiếp thiết kế, xây dựng và triển khai thực tế trên GitHub.</p>
@@ -609,7 +592,7 @@
 <!-- ===== CERTIFICATES ===== -->
 <section id="certificates" aria-labelledby="certificates-title">
   <div class="container">
-    <p class="section-label">05 — Chứng nhận</p>
+    <p class="section-label">04 — Chứng nhận</p>
     <div class="section-head">
       <h2 class="section-title" id="certificates-title">Chứng nhận và thành tựu</h2>
       <p class="section-sub">Các chứng nhận, chứng chỉ, giải thưởng và thành tựu nổi bật trong quá trình học tập và làm việc. Nhấn vào từng thẻ để xem ảnh gốc.</p>
@@ -816,7 +799,7 @@
 <!-- ===== SOCIALS ===== -->
 <section id="socials" aria-labelledby="socials-title">
   <div class="container">
-    <p class="section-label">06 — Mạng xã hội</p>
+    <p class="section-label">05 — Mạng xã hội</p>
     <div class="section-head">
       <h2 class="section-title" id="socials-title">Kết nối với tôi</h2>
       <p class="section-sub">Theo dõi các dự án, source code và cập nhật mới nhất của tôi qua các nền tảng bên dưới.</p>
@@ -892,7 +875,7 @@
   <div class="container">
     <div class="contact-grid">
       <div class="fade-in">
-        <p class="section-label">07 — Liên hệ</p>
+        <p class="section-label">06 — Liên hệ</p>
         <h2 class="section-title" id="contact-title">Hãy cùng<br />xây dựng gì đó</h2>
         <p class="section-sub">Có dự án trong đầu? Muốn mua sản phẩm? Hay chỉ muốn nói chuyện về code? Tôi luôn sẵn sàng!</p>
 
