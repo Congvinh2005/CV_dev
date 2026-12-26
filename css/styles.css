@@ -433,9 +433,9 @@ section {
 
 .about-info {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 1rem;
-  margin-top: 2rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin-top: 2.25rem;
 }
 
 .info-item {
@@ -1399,9 +1399,10 @@ footer {
     gap: 2.25rem;
   }
 
+  .about-info,
   .hero-info {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    margin-top: 2rem;
+    margin-top: 1.75rem;
   }
 
   .hero-visual { justify-content: center; }
@@ -1471,6 +1472,7 @@ footer {
     gap: 1.75rem;
   }
 
+  .about-info,
   .hero-info {
     margin-top: 1.5rem;
     gap: 0.65rem;
@@ -1602,7 +1604,8 @@ footer {
 
 @media (max-width: 400px) {
   .avatar-wrap { width: 175px; height: 175px; }
-  .about-info { grid-template-columns: 1fr; }
+  .about-info,
+  .hero-info { grid-template-columns: 1fr; }
   .socials-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
