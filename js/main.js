@@ -97,9 +97,49 @@ mbbankCloseBtns.forEach(button => {
 });
 
 document.addEventListener('keydown', (event) => {
-  if (event.key === 'Escape' && mbbankModal.classList.contains('open')) {
-    closeMbbankModal();
+  if (event.key === 'Escape') {
+    if (mbbankModal.classList.contains('open')) closeMbbankModal();
+    if (certModal && certModal.classList.contains('open')) closeCertModal();
   }
+});
+
+// === Certificate lightbox modal ===
+const certModal = document.getElementById('certModal');
+const certModalImg = document.getElementById('certModalImg');
+const certModalTitle = document.getElementById('certModalTitle');
+const certModalLink = document.getElementById('certModalLink');
+const certCloseBtns = document.querySelectorAll('[data-cert-modal-close]');
+
+function openCertModal(card) {
+  if (!certModal) return;
+  certModalImg.src = card.dataset.certSrc;
+  certModalImg.alt = card.dataset.certTitle;
+  certModalTitle.textContent = card.dataset.certTitle;
+  certModalLink.href = card.dataset.certHref;
+  certModal.classList.add('open');
+  certModal.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeCertModal() {
+  if (!certModal) return;
+  certModal.classList.remove('open');
+  certModal.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+}
+
+document.querySelectorAll('[data-cert-src]').forEach(card => {
+  card.addEventListener('click', () => openCertModal(card));
+  card.addEventListener('keydown', (event) => {
+    if (event.key === 'Enter' || event.key === ' ') {
+      event.preventDefault();
+      openCertModal(card);
+    }
+  });
+});
+
+certCloseBtns.forEach(button => {
+  button.addEventListener('click', closeCertModal);
 });
 
 // === Contact form ===
