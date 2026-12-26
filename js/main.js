@@ -150,28 +150,35 @@ const formStatus = document.getElementById('formStatus');
 contactForm.addEventListener('submit', async (e) => {
   e.preventDefault();
   const data = Object.fromEntries(new FormData(contactForm));
+  const msg = window.__portfolioI18n?.contact || {
+    errMissing: '⚠️ Vui lòng điền đầy đủ thông tin.',
+    sending: 'Đang gửi...',
+    okSent: '✓ Tin nhắn đã gửi! Tôi sẽ phản hồi trong 24 giờ.',
+    sent: 'Đã gửi ✓',
+    submit: 'Gửi tin nhắn →'
+  };
 
   if (!data.fname || !data.email || !data.message) {
     formStatus.classList.add('error');
-    formStatus.textContent = '⚠️ Vui lòng điền đầy đủ thông tin.';
+    formStatus.textContent = msg.errMissing;
     formStatus.classList.add('visible');
     return;
   }
 
-  submitBtn.textContent = 'Đang gửi...';
+  submitBtn.textContent = msg.sending;
   submitBtn.disabled = true;
 
   // Simulate send — replace with real API call
   await new Promise(r => setTimeout(r, 1200));
 
   formStatus.classList.remove('error');
-  formStatus.textContent = '✓ Tin nhắn đã gửi! Tôi sẽ phản hồi trong 24 giờ.';
+  formStatus.textContent = msg.okSent;
   formStatus.classList.add('visible');
-  submitBtn.textContent = 'Đã gửi ✓';
+  submitBtn.textContent = msg.sent;
   contactForm.reset();
 
   setTimeout(() => {
-    submitBtn.textContent = 'Gửi tin nhắn →';
+    submitBtn.textContent = window.__portfolioI18n?.contact?.submit || 'Gửi tin nhắn →';
     submitBtn.disabled = false;
     formStatus.classList.remove('visible');
   }, 5000);
